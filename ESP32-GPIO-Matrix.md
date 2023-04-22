@@ -1,4 +1,4 @@
-The PVIM, Precision Voltage IoT Monitor board, has been designed around the below GPIO Matrix.
+The **PVIM**, **Precision Voltage IoT Monitor** board, has been designed around the below GPIO Matrix.
 
 
 __PVIM ESP32 AD7606 SDK GPIOs__
