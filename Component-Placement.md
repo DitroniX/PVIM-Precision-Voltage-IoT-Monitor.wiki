@@ -1,6 +1,6 @@
 The PVIM, Precision Voltage IoT Monitor board, has been designed around a two layout PCB, with components on the top and solder jumpers on the bottom.
 
-The below are BETA examples of the board.
+The below are BETA examples of the board.  The actual board size is 100 x 90mm.
 
 **PCB Top**
 
