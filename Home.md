@@ -1,5 +1,3 @@
-[Read the project updates](Updates).
-
 **PVIM-Precision-Voltage-IoT-Monitor SDK**
 
 The PVIM Board is a Precision, Eight Channel, Synchronous Data Acquisition board with Simultaneously Sampled Isolated Inputs.
@@ -7,7 +5,7 @@ The PVIM Board is a Precision, Eight Channel, Synchronous Data Acquisition board
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Code docs](https://docs.ditronix.net/code/PVIM-Precision-Voltage-IoT-Monitor/) · [Schematics](https://docs.ditronix.net/projects/pvim/Schematic-Diagrams) · [Discussions](https://github.com/DitroniX/PVIM-Precision-Voltage-IoT-Monitor/discussions)
+[Code docs](https://docs.ditronix.net/code/PVIM-Precision-Voltage-IoT-Monitor/) · [Schematics](https://docs.ditronix.net/projects/pvim/Schematic-Diagrams) · [Board updates](https://docs.ditronix.net/projects/pvim/Updates) · [Discussions](https://github.com/DitroniX/PVIM-Precision-Voltage-IoT-Monitor/discussions)
 <!-- /ditronix-guide-links -->
 
 PVIM Beta PCB

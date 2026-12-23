@@ -1,5 +1,9 @@
 # Updates to the PVIM Precision Voltage Monitor project
 
+<!-- ditronix-updates-introduction -->
+This page tracks updates to PVIM Precision Voltage Monitor, including board revisions, releases and availability.
+<!-- /ditronix-updates-introduction -->
+
 [Back to the wiki home](Home)
 
 ## Latest updates
